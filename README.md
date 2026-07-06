@@ -1,5 +1,5 @@
 <div align="center">
-   <img src="opsmind-ai/frontend/public/logo.png" width="100" />
+   <img src="frontend/public/logo.png" width="100" />
    <h1>Opsmind Ai - Enterprise SOP Knowledge Brain<h1>
     <strong>A production-ready, context-aware corporate knowledge brain using Retrieval-Augmented Generation (RAG). OpsMind Ai transforms static standard operating procedures (SOPs) into an interactive, highly accurate AI assistant that strictly relies on approved documentation</strong>
    </p>
